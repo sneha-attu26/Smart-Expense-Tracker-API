@@ -1,0 +1,20 @@
+[
+  {
+    "id": "535e8bcc-49a0-4339-95d7-fc07cae2b239",
+    "email": "dev@test.com",
+    "passwordHash": "$2b$10$KTmWGamEq.i2Q1FO4FLF4u8ZaOHt1m5vNbFKe0dXcOcM9BuEe33jC",
+    "createdAt": "2026-08-01T18:11:01.213Z"
+  },
+  {
+    "id": "65f7dacc-7122-408c-985b-a77a216a77a8",
+    "email": "dev@test1.com",
+    "passwordHash": "$2b$10$xiZDbyp3rEwS6JB8c.E8hu7jTwe3suMJuTgJVQ6aZ3XCPYXOC8fpy",
+    "createdAt": "2026-08-01T19:21:15.804Z"
+  },
+  {
+    "id": "999a9c8d-d53c-42da-8a95-96cc1e709698",
+    "email": "dev@test2.com",
+    "passwordHash": "$2b$10$DIJXMMoafB2iYsTyUAKAUegd5gA8b3KM3atC8Mx8AqI7MPvBFDWuu",
+    "createdAt": "2026-08-01T20:36:23.515Z"
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "id": "f61c3a93-a0af-445a-93a1-d1c20368c9ec",
+    "action": "EXPENSE_CREATED",
+    "userId": "999a9c8d-d53c-42da-8a95-96cc1e709698",
+    "resourceType": "expense",
+    "resourceId": "03314faa-ce1c-4e42-936e-9a53912f4c74",
+    "timestamp": "2026-08-01T20:40:37.321Z"
+  },
+  {
+    "id": "ec8a0576-06d1-4831-9640-ee7d3de2e895",
+    "action": "EXPENSE_CREATED",
+    "userId": "999a9c8d-d53c-42da-8a95-96cc1e709698",
+    "resourceType": "expense",
+    "resourceId": "612a05e9-5ba6-4c89-9361-a99406f9cd35",
+    "timestamp": "2026-08-01T20:53:13.442Z"
+  }
+]

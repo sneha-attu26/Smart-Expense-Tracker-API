@@ -1,0 +1,41 @@
+[
+  {
+    "id": "eeb2df73-7594-45bd-8792-0f21267adb0a",
+    "userId": "bfc3c167-444d-48a0-9d3e-6df36dd113aa",
+    "title": "Coffee",
+    "category": "Food",
+    "date": "2026-07-15",
+    "amountInCents": 450,
+    "currency": "USD",
+    "createdAt": "2026-08-01T21:09:47.108Z",
+    "updatedAt": "2026-08-01T21:09:47.108Z",
+    "deletedAt": null,
+    "idempotencyKey": null
+  },
+  {
+    "id": "271fc3fa-c159-44a2-82c8-23100159c104",
+    "userId": "bfc3c167-444d-48a0-9d3e-6df36dd113aa",
+    "title": "Lunch",
+    "category": "Food",
+    "date": "2026-07-15",
+    "amountInCents": 1050,
+    "currency": "USD",
+    "createdAt": "2026-08-01T21:09:47.200Z",
+    "updatedAt": "2026-08-01T21:09:47.200Z",
+    "deletedAt": null,
+    "idempotencyKey": null
+  },
+  {
+    "id": "00e982bc-34ed-4473-93d8-94bbc3b1bc62",
+    "userId": "bfc3c167-444d-48a0-9d3e-6df36dd113aa",
+    "title": "Taxi",
+    "category": "Transport",
+    "date": "2026-07-16",
+    "amountInCents": 1200,
+    "currency": "USD",
+    "createdAt": "2026-08-01T21:09:47.630Z",
+    "updatedAt": "2026-08-01T21:09:47.630Z",
+    "deletedAt": null,
+    "idempotencyKey": null
+  }
+]

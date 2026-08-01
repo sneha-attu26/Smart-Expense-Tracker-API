@@ -1,0 +1,26 @@
+[
+  {
+    "id": "2eec86e3-036c-42bd-80fb-7c0921587c11",
+    "action": "EXPENSE_CREATED",
+    "userId": "bfc3c167-444d-48a0-9d3e-6df36dd113aa",
+    "resourceType": "expense",
+    "resourceId": "eeb2df73-7594-45bd-8792-0f21267adb0a",
+    "timestamp": "2026-08-01T21:09:47.111Z"
+  },
+  {
+    "id": "67dddad0-5c70-4afb-aacc-15360c8b7bfc",
+    "action": "EXPENSE_CREATED",
+    "userId": "bfc3c167-444d-48a0-9d3e-6df36dd113aa",
+    "resourceType": "expense",
+    "resourceId": "271fc3fa-c159-44a2-82c8-23100159c104",
+    "timestamp": "2026-08-01T21:09:47.204Z"
+  },
+  {
+    "id": "2ae5e282-0956-4933-83f5-d7072feaed99",
+    "action": "EXPENSE_CREATED",
+    "userId": "bfc3c167-444d-48a0-9d3e-6df36dd113aa",
+    "resourceType": "expense",
+    "resourceId": "00e982bc-34ed-4473-93d8-94bbc3b1bc62",
+    "timestamp": "2026-08-01T21:09:47.635Z"
+  }
+]
